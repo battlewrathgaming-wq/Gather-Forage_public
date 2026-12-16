@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "grouping": {"method": "merge", "cellSize": 0.16, "maxRadius": 0.12, "aspect": 1.5},
+  "reveal": "clockwise-square-spiral-from-centre-v1",
+  "kinds": ["herbalism", "mining"]
+}

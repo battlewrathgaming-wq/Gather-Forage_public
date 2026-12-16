@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Gather & Forage - Resource Map Lab
+## Notes: Isolated resource map preview with compiled zone indexes. /gnmap and /gnmapperf
+## Version: 0.5.3
+## SavedVariables: GatherNextResourceMapLabDB
+Locale-enUS.lua
+Performance.lua
+Core.lua
+Index.lua
+Grouping.lua
+Layout.lua
+Overview.lua
+Art.lua
+Map.lua
+Pins.xml

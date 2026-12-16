@@ -1,0 +1,4 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <Frame name="GatherNextRMLDotTemplate" mixin="GatherNextRMLDotMixin" virtual="true" hidden="true" enableMouse="false"><Size x="4" y="4"/></Frame>
+    <Button name="GatherNextRMLSummaryTemplate" mixin="GatherNextRMLSummaryMixin" virtual="true" hidden="true" enableMouse="true"><Size x="24" y="24"/></Button>
+</Ui>

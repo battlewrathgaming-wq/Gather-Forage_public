@@ -1,0 +1,17 @@
+local _,G=...
+local L=G.L
+L.HUD_TITLE="On-screen displays"
+L.HUD_GOALS="Show Goals"
+L.HUD_ARRIVAL="Show Whilst you're here"
+L.HUD_SETUP="Arrange displays"
+L.HUD_BUSY="Arrange displays out of combat with guidance stopped."
+L.HUD_HINT="Apply to save display visibility for this character."
+L.HUD_LAYOUT="Layout preview  ·  Sample data"
+L.HUD_MOVE="Drag the headings and Shift-drag the compass."
+L.HUD_COMBAT="Preview combat"
+L.HUD_RETURN="End combat preview"
+L.HUD_RESET="Reset positions"
+L.HUD_SAVE="Save positions"
+L.HUD_SAVED="Display positions saved. Apply any remaining changes separately."
+L.HUD_CREATURE="Savannah Huntress"
+L.HUD_MORE="+%d more"

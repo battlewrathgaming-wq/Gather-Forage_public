@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "evidence": "reviewed_source_identity",
+  "origin": "Existing Materials contract 2 exact ID/name registry, reviewed against ForeverDB-derived summary-002; no GM data.",
+  "entries": {
+    "324": {
+      "kind": "mining",
+      "name": "Small Thorium Vein"
+    },
+    "1610": {
+      "kind": "mining",
+      "name": "Incendicite Mineral Vein"
+    },
+    "1617": {
+      "kind": "herbalism",
+      "name": "Silverleaf"
+    },
+    "1618": {
+      "kind": "herbalism",
+      "name": "Peacebloom"
+    },
+    "1619": {
+      "kind": "herbalism",
+      "name": "Earthroot"
+    },
+    "1620": {
+      "kind": "herbalism",
+      "name": "Mageroyal"
+    },
+    "1621": {
+      "kind": "herbalism",
+      "name": "Briarthorn"
+    },
+    "1622": {
+      "kind": "herbalism",
+      "name": "Bruiseweed"
+    },
+    "1623": {
+      "kind": "herbalism",
+      "name": "Wild Steelbloom"
+    },
+    "1624": {
+      "kind": "herbalism",
+      "name": "Kingsblood"
+    },
+    "1628": {
+      "kind": "herbalism",
+      "name": "Grave Moss"
+    },
+    "1667": {
+      "kind": "mining",
+      "name": "Incendicite Mineral Vein"
+    },
+    "1731": {
+      "kind": "mining",
+      "name": "Copper Vein"
+    },
+    "1732": {
+      "kind": "mining",
+      "name": "Tin Vein"
+    },
+    "1733": {
+      "kind": "mining",
+      "name": "Silver Vein"
+    },
+    "1734": {
+      "kind": "mining",
+      "name": "Gold Vein"
+    },
+    "1735": {
+      "kind": "mining",
+      "name": "Iron Deposit"
+    },
+    "2039": {
+      "kind": "chest",
+      "name": "Hidden Strongbox"
+    },
+    "2040": {
+      "kind": "mining",
+      "name": "Mithril Deposit"
+    },
+    "2041": {
+      "kind": "herbalism",
+      "name": "Liferoot"
+    },
+    "2042": {
+      "kind": "herbalism",
+      "name": "Fadeleaf"
+    },
+    "2043": {
+      "kind": "herbalism",
+      "name": "Khadgar's Whisker"
+    },
+    "2044": {
+      "kind": "herbalism",
+      "name": "Wintersbite"
+    },
+    "2045": {
+      "kind": "herbalism",
+      "name": "Stranglekelp"
+    },
+    "2046": {
+      "kind": "herbalism",
+      "name": "Goldthorn"
+    },
+    "2047": {
+      "kind": "mining",
+      "name": "Truesilver Deposit"
+    },
+    "2054": {
+      "kind": "mining",
+      "name": "Tin Vein"
+    },
+    "2055": {
+      "kind": "mining",
+      "name": "Copper Vein"
+    },
+    "2549": {
+      "kind": "chest",
+      "name": "Cookie Test Chest"
+    },
+    "2843": {
+      "kind": "chest",
+      "name": "Battered Chest"
+    },
+    "2844": {
+      "kind": "chest",
+      "name": "Battered Chest"
+    },
+    "2845": {
+      "kind": "chest",
+      "name": "Tattered Chest"
+    },
+    "2846": {
+      "kind": "chest",
+      "name": "Tattered Chest"
+    },
+    "2847": {
+      "kind": "chest",
+      "name": "Tattered Chest"
+    },
+    "2849": {
+      "kind": "chest",
+      "name": "Battered Chest"
+    },
+    "2850": {
+      "kind": "chest",
+      "name": "Solid Chest"
+    },
+    "2851": {
+      "kind": "chest",
+      "name": "Iron Bound Chest"
+    },
+    "2852": {
+      "kind": "chest",
+      "name": "Solid Chest"
+    },
+    "2853": {
+      "kind": "chest",
+      "name": "Iron Bound Chest"
+    },
+    "2854": {
+      "kind": "chest",
+      "name": "Iron Bound Chest"
+    },
+    "2855": {
+      "kind": "chest",
+      "name": "Solid Chest"
+    },
+    "2856": {
+      "kind": "chest",
+      "name": "Iron Bound Chest"
+    },
+    "2857": {
+      "kind": "chest",
+      "name": "Solid Chest"
+    },
+    "2866": {
+      "kind": "herbalism",
+      "name": "Firebloom"
+    },
+    "2885": {
+      "kind": "chest",
+      "name": "Large Crate"
+    },
+    "2886": {
+      "kind": "chest",
+      "name": "Barrel"
+    },
+    "3642": {
+      "kind": "chest",
+      "name": "Kolkars' Booty"
+    },
+    "3658": {
+      "kind": "chest",
+      "name": "Water Barrel"
+    },
+    "3659": {
+      "kind": "chest",
+      "name": "Barrel of Melon Juice"
+    },
+    "3660": {
+      "kind": "chest",
+      "name": "Armor Crate"
+    },
+    "3661": {
+      "kind": "chest",
+      "name": "Weapon Crate"
+    },
+    "3662": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "3689": {
+      "kind": "chest",
+      "name": "Weapon Crate"
+    },
+    "3690": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "3691": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "3693": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "3694": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "3702": {
+      "kind": "chest",
+      "name": "Armor Crate"
+    },
+    "3703": {
+      "kind": "chest",
+      "name": "Armor Crate"
+    },
+    "3704": {
+      "kind": "chest",
+      "name": "Weapon Crate"
+    },
+    "3705": {
+      "kind": "chest",
+      "name": "Barrel of Milk"
+    },
+    "3706": {
+      "kind": "chest",
+      "name": "Barrel of Sweet Nectar"
+    },
+    "3714": {
+      "kind": "chest",
+      "name": "Alliance Strongbox"
+    },
+    "3715": {
+      "kind": "chest",
+      "name": "Alliance Chest"
+    },
+    "3719": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "3724": {
+      "kind": "herbalism",
+      "name": "Peacebloom"
+    },
+    "3725": {
+      "kind": "herbalism",
+      "name": "Silverleaf"
+    },
+    "3726": {
+      "kind": "herbalism",
+      "name": "Earthroot"
+    },
+    "3727": {
+      "kind": "herbalism",
+      "name": "Mageroyal"
+    },
+    "3729": {
+      "kind": "herbalism",
+      "name": "Briarthorn"
+    },
+    "3730": {
+      "kind": "herbalism",
+      "name": "Bruiseweed"
+    },
+    "3763": {
+      "kind": "mining",
+      "name": "Copper Vein"
+    },
+    "3764": {
+      "kind": "mining",
+      "name": "Tin Vein"
+    },
+    "4095": {
+      "kind": "chest",
+      "name": "Alliance Strongbox"
+    },
+    "4096": {
+      "kind": "chest",
+      "name": "Alliance Chest"
+    },
+    "4148": {
+      "kind": "chest",
+      "name": "Mithril Bound Chest"
+    },
+    "4149": {
+      "kind": "chest",
+      "name": "Solid Chest"
+    },
+    "19019": {
+      "kind": "chest",
+      "name": "Box of Assorted Parts"
+    },
+    "19020": {
+      "kind": "chest",
+      "name": "Box of Assorted Parts"
+    },
+    "19021": {
+      "kind": "chest",
+      "name": "Rusty Chest"
+    },
+    "19903": {
+      "kind": "mining",
+      "name": "Indurium Mineral Vein"
+    },
+    "20691": {
+      "kind": "chest",
+      "name": "Cozzle's Footlocker"
+    },
+    "73939": {
+      "kind": "mining",
+      "name": "Ooze Covered Iron Deposit"
+    },
+    "73940": {
+      "kind": "mining",
+      "name": "Ooze Covered Silver Vein"
+    },
+    "73941": {
+      "kind": "mining",
+      "name": "Ooze Covered Gold Vein"
+    },
+    "74447": {
+      "kind": "chest",
+      "name": "Large Iron Bound Chest"
+    },
+    "74448": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "75293": {
+      "kind": "chest",
+      "name": "Large Battered Chest"
+    },
+    "75295": {
+      "kind": "chest",
+      "name": "Large Iron Bound Chest"
+    },
+    "75296": {
+      "kind": "chest",
+      "name": "Large Iron Bound Chest"
+    },
+    "75297": {
+      "kind": "chest",
+      "name": "Large Iron Bound Chest"
+    },
+    "75298": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "75299": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "75300": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "103709": {
+      "kind": "mining",
+      "name": "Tin Vein"
+    },
+    "103710": {
+      "kind": "mining",
+      "name": "Iron Deposit"
+    },
+    "103711": {
+      "kind": "mining",
+      "name": "Tin Vein"
+    },
+    "103712": {
+      "kind": "mining",
+      "name": "Iron Deposit"
+    },
+    "103713": {
+      "kind": "mining",
+      "name": "Copper Vein"
+    },
+    "103714": {
+      "kind": "mining",
+      "name": "Copper Vein"
+    },
+    "105569": {
+      "kind": "mining",
+      "name": "Silver Vein"
+    },
+    "105570": {
+      "kind": "chest",
+      "name": "Alliance Strongbox"
+    },
+    "105571": {
+      "kind": "chest",
+      "name": "Tattered Chest"
+    },
+    "105577": {
+      "kind": "chest",
+      "name": "Horde Strongbox"
+    },
+    "105578": {
+      "kind": "chest",
+      "name": "Horde Chest"
+    },
+    "105579": {
+      "kind": "chest",
+      "name": "Alliance Chest"
+    },
+    "105580": {
+      "kind": "chest",
+      "name": "Alliance Strongbox"
+    },
+    "105581": {
+      "kind": "chest",
+      "name": "Alliance Chest"
+    },
+    "106318": {
+      "kind": "chest",
+      "name": "Battered Chest"
+    },
+    "106319": {
+      "kind": "chest",
+      "name": "Battered Chest"
+    },
+    "111095": {
+      "kind": "chest",
+      "name": "Alliance Chest"
+    },
+    "123309": {
+      "kind": "mining",
+      "name": "Ooze Covered Truesilver Deposit"
+    },
+    "123310": {
+      "kind": "mining",
+      "name": "Ooze Covered Mithril Deposit"
+    },
+    "123848": {
+      "kind": "mining",
+      "name": "Ooze Covered Thorium Vein"
+    },
+    "131978": {
+      "kind": "chest",
+      "name": "Large Mithril Bound Chest"
+    },
+    "131979": {
+      "kind": "chest",
+      "name": "Large Darkwood Chest"
+    },
+    "141596": {
+      "kind": "chest",
+      "name": "Witch Doctor's Chest"
+    },
+    "141979": {
+      "kind": "chest",
+      "name": "Ancient Treasure"
+    },
+    "142140": {
+      "kind": "herbalism",
+      "name": "Purple Lotus"
+    },
+    "142141": {
+      "kind": "herbalism",
+      "name": "Arthas' Tears"
+    },
+    "142142": {
+      "kind": "herbalism",
+      "name": "Sungrass"
+    },
+    "142143": {
+      "kind": "herbalism",
+      "name": "Blindweed"
+    },
+    "142144": {
+      "kind": "herbalism",
+      "name": "Ghost Mushroom"
+    },
+    "142145": {
+      "kind": "herbalism",
+      "name": "Gromsblood"
+    },
+    "142184": {
+      "kind": "chest",
+      "name": "Captain's Chest"
+    },
+    "142191": {
+      "kind": "chest",
+      "name": "Horde Supply Crate"
+    },
+    "150079": {
+      "kind": "mining",
+      "name": "Mithril Deposit"
+    },
+    "150080": {
+      "kind": "mining",
+      "name": "Gold Vein"
+    },
+    "150081": {
+      "kind": "mining",
+      "name": "Truesilver Deposit"
+    },
+    "150082": {
+      "kind": "mining",
+      "name": "Small Thorium Vein"
+    },
+    "152608": {
+      "kind": "chest",
+      "name": "Kolkar's Booty"
+    },
+    "152618": {
+      "kind": "chest",
+      "name": "Kolkar's Booty"
+    },
+    "153453": {
+      "kind": "chest",
+      "name": "Solid Chest"
+    },
+    "153454": {
+      "kind": "chest",
+      "name": "Solid Chest"
+    },
+    "153455": {
+      "kind": "chest",
+      "name": "Mithril Bound Chest"
+    },
+    "153457": {
+      "kind": "chest",
+      "name": "Mithril Bound Chest"
+    },
+    "153458": {
+      "kind": "chest",
+      "name": "Mithril Bound Chest"
+    },
+    "153461": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "153462": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "153463": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "153464": {
+      "kind": "chest",
+      "name": "Large Solid Chest"
+    },
+    "153465": {
+      "kind": "chest",
+      "name": "Large Mithril Bound Chest"
+    },
+    "153468": {
+      "kind": "chest",
+      "name": "Large Mithril Bound Chest"
+    },
+    "153469": {
+      "kind": "chest",
+      "name": "Large Mithril Bound Chest"
+    },
+    "153472": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "153473": {
+      "kind": "chest",
+      "name": "Food Crate"
+    },
+    "160845": {
+      "kind": "chest",
+      "name": "Dark Coffer"
+    },
+    "165658": {
+      "kind": "mining",
+      "name": "Dark Iron Deposit"
+    },
+    "175404": {
+      "kind": "mining",
+      "name": "Rich Thorium Vein"
+    },
+    "176224": {
+      "kind": "chest",
+      "name": "Supply Crate"
+    },
+    "176583": {
+      "kind": "herbalism",
+      "name": "Golden Sansam"
+    },
+    "176584": {
+      "kind": "herbalism",
+      "name": "Dreamfoil"
+    },
+    "176586": {
+      "kind": "herbalism",
+      "name": "Mountain Silversage"
+    },
+    "176587": {
+      "kind": "herbalism",
+      "name": "Plaguebloom"
+    },
+    "176588": {
+      "kind": "herbalism",
+      "name": "Icecap"
+    },
+    "176589": {
+      "kind": "herbalism",
+      "name": "Black Lotus"
+    },
+    "176636": {
+      "kind": "herbalism",
+      "name": "Sungrass"
+    },
+    "176637": {
+      "kind": "herbalism",
+      "name": "Gromsblood"
+    },
+    "176638": {
+      "kind": "herbalism",
+      "name": "Golden Sansam"
+    },
+    "176639": {
+      "kind": "herbalism",
+      "name": "Dreamfoil"
+    },
+    "176640": {
+      "kind": "herbalism",
+      "name": "Mountain Silversage"
+    },
+    "176641": {
+      "kind": "herbalism",
+      "name": "Plaguebloom"
+    },
+    "176642": {
+      "kind": "herbalism",
+      "name": "Arthas' Tears"
+    },
+    "176643": {
+      "kind": "mining",
+      "name": "Small Thorium Vein"
+    },
+    "176644": {
+      "kind": "mining",
+      "name": "Rich Thorium Vein"
+    },
+    "176645": {
+      "kind": "mining",
+      "name": "Mithril Deposit"
+    },
+    "177388": {
+      "kind": "mining",
+      "name": "Ooze Covered Rich Thorium Vein"
+    },
+    "179486": {
+      "kind": "chest",
+      "name": "Battered Footlocker"
+    },
+    "179487": {
+      "kind": "chest",
+      "name": "Waterlogged Footlocker"
+    },
+    "179488": {
+      "kind": "chest",
+      "name": "Battered Footlocker"
+    },
+    "179489": {
+      "kind": "chest",
+      "name": "Waterlogged Footlocker"
+    },
+    "179490": {
+      "kind": "chest",
+      "name": "Battered Footlocker"
+    },
+    "179491": {
+      "kind": "chest",
+      "name": "Waterlogged Footlocker"
+    },
+    "179492": {
+      "kind": "chest",
+      "name": "Dented Footlocker"
+    },
+    "179493": {
+      "kind": "chest",
+      "name": "Mossy Footlocker"
+    },
+    "179494": {
+      "kind": "chest",
+      "name": "Dented Footlocker"
+    },
+    "179495": {
+      "kind": "chest",
+      "name": "Mossy Footlocker"
+    },
+    "179496": {
+      "kind": "chest",
+      "name": "Dented Footlocker"
+    },
+    "179497": {
+      "kind": "chest",
+      "name": "Mossy Footlocker"
+    },
+    "179498": {
+      "kind": "chest",
+      "name": "Scarlet Footlocker"
+    },
+    "179501": {
+      "kind": "chest",
+      "name": "Knot Thimblejack's Cache"
+    },
+    "179564": {
+      "kind": "chest",
+      "name": "Gordok Tribute"
+    },
+    "179697": {
+      "kind": "chest",
+      "name": "Arena Treasure Chest"
+    },
+    "180164": {
+      "kind": "herbalism",
+      "name": "Sungrass"
+    },
+    "180165": {
+      "kind": "herbalism",
+      "name": "Purple Lotus"
+    },
+    "180166": {
+      "kind": "herbalism",
+      "name": "Mountain Silversage"
+    },
+    "180167": {
+      "kind": "herbalism",
+      "name": "Golden Sansam"
+    },
+    "180168": {
+      "kind": "herbalism",
+      "name": "Dreamfoil"
+    },
+    "180184": {
+      "kind": "fishing",
+      "name": "School of Fish"
+    },
+    "180215": {
+      "kind": "mining",
+      "name": "Hakkari Thorium Vein"
+    },
+    "180248": {
+      "kind": "fishing",
+      "name": "School of Tastyfish"
+    },
+    "180582": {
+      "kind": "fishing",
+      "name": "Oily Blackmouth School"
+    },
+    "180656": {
+      "kind": "fishing",
+      "name": "Sagefish School"
+    },
+    "180657": {
+      "kind": "fishing",
+      "name": "Firefin Snapper School"
+    },
+    "180658": {
+      "kind": "fishing",
+      "name": "School of Deviate Fish"
+    },
+    "180663": {
+      "kind": "fishing",
+      "name": "Sagefish School"
+    },
+    "180664": {
+      "kind": "fishing",
+      "name": "Oily Blackmouth School"
+    },
+    "180682": {
+      "kind": "fishing",
+      "name": "Oily Blackmouth School"
+    },
+    "180683": {
+      "kind": "fishing",
+      "name": "Firefin Snapper School"
+    },
+    "180684": {
+      "kind": "fishing",
+      "name": "Greater Sagefish School"
+    },
+    "180712": {
+      "kind": "fishing",
+      "name": "Stonescale Eel Swarm"
+    },
+    "180750": {
+      "kind": "fishing",
+      "name": "Oily Blackmouth School"
+    },
+    "180752": {
+      "kind": "fishing",
+      "name": "Firefin Snapper School"
+    },
+    "180900": {
+      "kind": "fishing",
+      "name": "Oily Blackmouth School"
+    },
+    "180902": {
+      "kind": "fishing",
+      "name": "Firefin Snapper School"
+    },
+    "181068": {
+      "kind": "mining",
+      "name": "Small Obsidian Chunk"
+    },
+    "181069": {
+      "kind": "mining",
+      "name": "Large Obsidian Chunk"
+    },
+    "181085": {
+      "kind": "chest",
+      "name": "Stratholme Supply Crate"
+    },
+    "181108": {
+      "kind": "mining",
+      "name": "Truesilver Deposit"
+    },
+    "181109": {
+      "kind": "mining",
+      "name": "Gold Vein"
+    },
+    "181248": {
+      "kind": "mining",
+      "name": "Copper Vein"
+    },
+    "181249": {
+      "kind": "mining",
+      "name": "Tin Vein"
+    },
+    "181665": {
+      "kind": "chest",
+      "name": "Burial Chest"
+    },
+    "181798": {
+      "kind": "chest",
+      "name": "Fel Iron Chest"
+    },
+    "181800": {
+      "kind": "chest",
+      "name": "Heavy Fel Iron Chest"
+    },
+    "181802": {
+      "kind": "chest",
+      "name": "Adamantite Bound Chest"
+    },
+    "181804": {
+      "kind": "chest",
+      "name": "Felsteel Chest"
+    },
+    "183046": {
+      "kind": "herbalism",
+      "name": "Blindweed"
+    },
+    "184930": {
+      "kind": "chest",
+      "name": "Solid Fel Iron Chest"
+    },
+    "184933": {
+      "kind": "chest",
+      "name": "Solid Fel Iron Chest"
+    },
+    "184935": {
+      "kind": "chest",
+      "name": "Solid Fel Iron Chest"
+    },
+    "300400": {
+      "kind": "chest",
+      "name": "Gordok Tribute"
+    },
+    "300401": {
+      "kind": "chest",
+      "name": "Gordok Tribute"
+    },
+    "300402": {
+      "kind": "chest",
+      "name": "Gordok Tribute"
+    },
+    "300403": {
+      "kind": "chest",
+      "name": "Gordok Tribute"
+    },
+    "300404": {
+      "kind": "chest",
+      "name": "Gordok Tribute"
+    },
+    "300405": {
+      "kind": "chest",
+      "name": "Gordok Tribute"
+    },
+    "566779": {
+      "kind": "mining",
+      "name": "Heavy Thorium Vein"
+    },
+    "566786": {
+      "kind": "herbalism",
+      "name": "Demonsage"
+    },
+    "566788": {
+      "kind": "herbalism",
+      "name": "Marefoil"
+    },
+    "626752": {
+      "kind": "chest",
+      "name": "Dented Chest"
+    },
+    "657380": {
+      "kind": "herbalism",
+      "name": "Silverleaf"
+    },
+    "657382": {
+      "kind": "herbalism",
+      "name": "Peacebloom"
+    },
+    "657383": {
+      "kind": "herbalism",
+      "name": "Earthroot"
+    },
+    "657384": {
+      "kind": "herbalism",
+      "name": "Mageroyal"
+    },
+    "657385": {
+      "kind": "herbalism",
+      "name": "Briarthorn"
+    },
+    "657386": {
+      "kind": "herbalism",
+      "name": "Bruiseweed"
+    },
+    "657387": {
+      "kind": "herbalism",
+      "name": "Wild Steelbloom"
+    },
+    "657388": {
+      "kind": "herbalism",
+      "name": "Kingsblood"
+    },
+    "657389": {
+      "kind": "herbalism",
+      "name": "Grave Moss"
+    },
+    "657390": {
+      "kind": "herbalism",
+      "name": "Liferoot"
+    },
+    "657391": {
+      "kind": "herbalism",
+      "name": "Fadeleaf"
+    },
+    "657392": {
+      "kind": "herbalism",
+      "name": "Khadgar's Whisker"
+    },
+    "657393": {
+      "kind": "herbalism",
+      "name": "Wintersbite"
+    },
+    "657394": {
+      "kind": "herbalism",
+      "name": "Stranglekelp"
+    },
+    "657395": {
+      "kind": "herbalism",
+      "name": "Firebloom"
+    },
+    "657396": {
+      "kind": "herbalism",
+      "name": "Purple Lotus"
+    },
+    "657397": {
+      "kind": "herbalism",
+      "name": "Goldthorn"
+    },
+    "657398": {
+      "kind": "herbalism",
+      "name": "Arthas' Tears"
+    },
+    "657399": {
+      "kind": "herbalism",
+      "name": "Sungrass"
+    },
+    "657400": {
+      "kind": "herbalism",
+      "name": "Blindweed"
+    },
+    "657401": {
+      "kind": "herbalism",
+      "name": "Ghost Mushroom"
+    },
+    "657402": {
+      "kind": "herbalism",
+      "name": "Gromsblood"
+    },
+    "657403": {
+      "kind": "herbalism",
+      "name": "Golden Sansam"
+    },
+    "657404": {
+      "kind": "herbalism",
+      "name": "Dreamfoil"
+    },
+    "657405": {
+      "kind": "herbalism",
+      "name": "Mountain Silversage"
+    },
+    "657406": {
+      "kind": "herbalism",
+      "name": "Icecap"
+    },
+    "657408": {
+      "kind": "herbalism",
+      "name": "Plaguebloom"
+    },
+    "657409": {
+      "kind": "herbalism",
+      "name": "Black Lotus"
+    },
+    "657410": {
+      "kind": "herbalism",
+      "name": "Demonsage"
+    },
+    "657411": {
+      "kind": "herbalism",
+      "name": "Marefoil"
+    },
+    "657458": {
+      "kind": "herbalism",
+      "name": "Earthroot"
+    },
+    "657459": {
+      "kind": "herbalism",
+      "name": "Mageroyal"
+    },
+    "657460": {
+      "kind": "herbalism",
+      "name": "Briarthorn"
+    },
+    "657461": {
+      "kind": "herbalism",
+      "name": "Bruiseweed"
+    },
+    "657462": {
+      "kind": "herbalism",
+      "name": "Sungrass"
+    },
+    "657463": {
+      "kind": "herbalism",
+      "name": "Gromsblood"
+    },
+    "657464": {
+      "kind": "herbalism",
+      "name": "Golden Sansam"
+    },
+    "657465": {
+      "kind": "herbalism",
+      "name": "Dreamfoil"
+    },
+    "657466": {
+      "kind": "herbalism",
+      "name": "Mountain Silversage"
+    },
+    "657467": {
+      "kind": "herbalism",
+      "name": "Plaguebloom"
+    },
+    "657468": {
+      "kind": "herbalism",
+      "name": "Arthas' Tears"
+    }
+  }
+}

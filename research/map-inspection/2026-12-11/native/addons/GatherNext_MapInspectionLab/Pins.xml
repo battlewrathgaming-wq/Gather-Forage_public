@@ -1,0 +1,4 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+ <Frame name="GatherNextMILDotTemplate" mixin="GatherNextMILDotMixin" virtual="true" hidden="true" enableMouse="false"><Size x="5" y="5"/></Frame>
+ <Button name="GatherNextMILGroupTemplate" mixin="GatherNextMILGroupMixin" virtual="true" hidden="true" enableMouse="true"><Size x="26" y="26"/></Button>
+</Ui>

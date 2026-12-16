@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="6 4 272 246" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="tanning" x1="0" y1=".15" x2=".91" y2=".95">
+<stop stop-color="#956036" stop-opacity=".22"/><stop offset=".23" stop-color="#81512b" stop-opacity=".86"/><stop offset=".49" stop-color="#391e0d"/><stop offset=".78" stop-color="#6b3e1e" stop-opacity=".88"/><stop offset=".99" stop-color="#cb9459" stop-opacity=".2"/>
+</linearGradient>
+<radialGradient id="worn" cx=".49" cy=".48" r=".58"><stop stop-color="#1a0d04"/><stop offset=".66" stop-color="#2f150b" stop-opacity=".66"/><stop offset=".94" stop-color="#ad6b32" stop-opacity=".21"/><stop offset="1" stop-color="#deae6c" stop-opacity="0"/></radialGradient>
+<filter id="sueded" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency=".13 .32" numOctaves="4" seed="7" result="fibres"/>
+<feDisplacementMap in="SourceGraphic" in2="fibres" scale="6" xChannelSelector="R" yChannelSelector="B"/>
+</filter>
+<filter id="flecks"><feTurbulence type="fractalNoise" baseFrequency=".45 .68" numOctaves="4" seed="5"/><feColorMatrix type="saturate" values="0"/></filter>
+
+<path id="pelt" fill-rule="evenodd" d="M20 19Q52 9 127 13L172 11L216 15L237 14Q258 17 262 40Q265 75 263 110L265 136L260 149L263 153L258 167L252 169L257 174L253 178L249 177L246 189L240 190L240 197L234 199L235 204L229 206L219 203L221 207L228 210L217 213L211 220L205 218L192 224L194 230L182 229L173 235L158 232L163 236L141 239L111 236L104 230L100 235L67 232L52 228L35 232L12 224Q28 194 22 151L24 131L21 125L22 72L19 47L23 38L18 30Z M33 203l8 -6l-5 8Z M237 29l10 -4l-7 7Z M48 225l5 -3l-2 5Z M32 48l10 -5l-6 7Z M248 165l4 2l-6 6l-2 -1Z M230 192l4 -5l2 4l-2 3Z M178 223l6 -4l-1 3Z M199 212l4 1l-1 3l-7 1Z M141 231l4 -3l6 1l-3 3Z"/>
+<path id="rimwear" d="M16 224L35 232L52 228L67 232L100 235L104 230L111 236L141 239L163 236L158 232L173 235L182 229L194 230L192 224L205 218L211 220L217 213L228 210L221 207L219 203L229 206L235 204L234 199L240 197L240 190L246 189L249 177L253 178L257 174L252 169L258 167L263 153L260 149L265 136" fill="none"/>
+<clipPath id="cut"><use xlink:href="#pelt" clip-rule="evenodd"/></clipPath>
+</defs>
+<g filter="url(#sueded)">
+<use xlink:href="#rimwear" stroke="#231304" stroke-width="5" transform="translate(0 1)" stroke-linejoin="round"/>
+<use xlink:href="#rimwear" stroke="#ac6c36" stroke-width="3.4" transform="translate(0 1)" stroke-linejoin="round"/>
+<use xlink:href="#pelt" fill="url(#tanning)" stroke="#c4945a" stroke-opacity=".48" stroke-width="1.3"/>
+<use xlink:href="#pelt" fill="url(#worn)"/>
+<g clip-path="url(#cut)">
+ <use xlink:href="#rimwear" stroke="#a65d2c" stroke-width="22" stroke-opacity=".5"/>
+ <use xlink:href="#rimwear" stroke="#dca260" stroke-width="12" stroke-dasharray="22 6 5 3 17 9" stroke-opacity=".36"/>
+ <path d="M213 203l11 1l-8 4l-11 -7M234 181l7 -9l-2 10l-9 5M158 228l-18 -3l-7 5l-19 -4l24 -1M249 145l1 15l6 -19M225 187l-3 10l-2 -3" fill="#c2864f" opacity=".65"/>
+ <use xlink:href="#rimwear" stroke="#f4c785" stroke-width="3" stroke-linecap="round" stroke-dasharray="24 3 1 9 5 2" opacity=".8"/>
+ <use xlink:href="#pelt" fill="none" stroke="#f1ba77" stroke-width="1.8" stroke-opacity=".61"/>
+</g>
+<g clip-path="url(#cut)" opacity=".55" style="mix-blend-mode:overlay"><rect width="284" height="272" filter="url(#flecks)"/></g>
+</g>
+
+<g class="fray" fill="none" stroke-linecap="round"></g>
+
+<g class="raw-only" fill="none">
+ <path d="M40 221L84 225L97 226M115 227L148 230M164 225l11 1M246 136l-5 22M232 173l-4 8" stroke="#281106" stroke-width="2.5" stroke-dasharray="4 3"/>
+ <path d="M40 220L84 224L97 225M115 226L148 229M164 224l11 1M246 135l-5 22M232 172l-4 8" stroke="#d6a868" stroke-width="1.2" stroke-dasharray="4 3"/>
+ <path d="M242 156q-2 9 5 9t9 8M148 229q8 -3 12 2" stroke="#edbb74" stroke-width="1.25"/>
+</g>
+<g class="stitches" fill="none">
+<path d="M53 23Q114 16 181 20L245 25Q254 65 245 119M246 129L243 158" stroke="#c9955c" stroke-width="1.4" stroke-dasharray="5 4" opacity=".68"/>
+<path d="M51 27Q153 21 241 28L246 79" stroke="#e7c08b" stroke-opacity=".22"/>
+<path d="M212 21L223 11M220 21L229 11M228 21L237 11M242 37L258 31M243 45L258 39M244 53L257 47" stroke="#211006" stroke-width="4"/>
+<path d="M212 21L223 11M220 21L229 11M228 21L237 11M242 37L258 31M243 45L258 39M244 53L257 47" stroke="#dcaa69" stroke-width="1.7"/>
+</g>
+</svg>

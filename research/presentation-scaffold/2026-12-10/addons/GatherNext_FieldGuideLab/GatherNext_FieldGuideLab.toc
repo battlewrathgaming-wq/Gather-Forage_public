@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Gather & Forage - Field Guide Lab
+## Notes: Standalone presentation scaffold. Placeholder data only. /gnstyle
+## Version: 0.3.12-dev
+## OptionalDeps: GatherNext_MapInspectionLab
+Locale-enUS.lua
+Widgets.lua
+Pages.lua
+FieldKit.lua
+Core.lua
+Journey.lua
+SeekerJourney.lua
+PostIdentity.lua
+MapInspection.lua
+TargetData.lua
+TargetModel.lua
+TargetActions.lua
+Targets.lua
+TargetCoverage.lua

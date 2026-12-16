@@ -1,0 +1,25 @@
+-- Field Guide release preparation
+local _,G=...
+local L=G.L
+L.NEEDS_INSPECTION="Gather & Forage needs Map Inspection. Enable it and reload the UI."
+L.GOALS_REVIEW="Progress uses items in your bags. Completed goals stay complete until you change or clear the quantity in Materials."
+L.GOAL_TOTAL="%d / %d"
+L.GOAL_WAIT="Waiting for bags"
+L.GOAL_MET="Complete\n%s"
+L.GOALS_MET="Route goals complete"
+L.MATERIAL_UNSTAR="Remove this material from Starred"
+L.STARRED_HELP="Review saved materials and sources in Finder."
+L.RESULTS="Sources"
+L.EMPTY_STARS="Star a material in Finder to keep it here."
+L.EMPTY_SOURCES="Star a source in Finder or Targets to keep it here."
+L.STAR_CONTEXT="%s  ·  %s  ·  %s"
+L.STAR_MISSING="This source is unavailable. Check the continent data and try again. You can still remove the bookmark."
+L.ITEM_MISSING="This item is unavailable. You can still remove the bookmark."
+L.CHOOSE_HELP="Search or choose a material to review before adding it to Seeker."
+L.ADD_INFO="No gathering method is available for this material."
+L.J_COLLECTIONS="Search by name, item ID or link, or choose a starred material."
+L.J_RETRY="Retry"
+L.J_UNAVAILABLE="Zone data unavailable"
+L.targets.unavailable="Check that the continent data package is installed and enabled, then retry."
+L.K_OPTIONS="Planning help"
+L.FOOT=L.targets.session

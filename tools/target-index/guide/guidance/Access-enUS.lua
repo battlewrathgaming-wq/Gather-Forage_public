@@ -1,0 +1,10 @@
+local _,G=...
+local L=G.L
+L.ACCESS_FINDER="Left-click to open Finder"
+L.ACCESS_SEEKER="Right-click to open Seeker"
+L.ACCESS_MOVE="Shift-drag to move around the minimap"
+L.ACCESS_OVERVIEW="Resource overview"
+L.ACCESS_LOAD="Click to choose local herbs and ore"
+L.ACCESS_BUSY="Return from Planning or location inspection to browse resources."
+L.ACCESS_MISSING="Resource overview is unavailable. Check that the optional module is installed and enabled."
+L.ACCESS_COMBAT="Open Resource overview after combat."

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="-52 -52 104 104"><defs><linearGradient id="burnish" x1="0" y1="0" x2=".15" y2="1">
+<stop stop-color="#fff2ac"/><stop offset=".125" stop-color="#9c5c26"/><stop offset=".35" stop-color="#e5a95d"/><stop offset=".66" stop-color="#734020"/><stop offset=".9" stop-color="#e8b86b"/><stop offset="1" stop-color="#523317"/>
+</linearGradient>
+<linearGradient id="darkmetal" x2=".5" y2="1"><stop stop-color="#916038"/><stop offset=".47" stop-color="#35200e"/><stop offset=".89" stop-color="#764521"/><stop offset="1" stop-color="#e0b16a"/></linearGradient>
+
+<g id="crown">
+<path d="M-20 -33Q-8 -36 0 -50Q8 -36 20 -33L0 -26Z" fill="url(#burnish)" stroke="#271609" stroke-width="1.8"/>
+<path d="M0 -45L4 -38L0 -34L-4 -38Z" fill="#c5e1e5" stroke="#462913" stroke-width="1.4"/>
+</g>
+<g id="bezel">
+<circle r="39" fill="url(#burnish)" stroke="#1b0f05" stroke-width="2"/>
+<circle r="36" fill="#38200d" stroke="#fee29f" stroke-width=".8"/>
+<circle r="34" stroke="#c39253" stroke-dasharray="1.25 3.2" stroke-width="2.8" fill="none"/>
+<circle r="31.5" fill="#16110d" stroke="url(#burnish)" stroke-width="2.8"/>
+<use xlink:href="#crown"/>
+<use xlink:href="#crown" transform="rotate(180) scale(.8 .94)"/>
+</g>
+<g id="jewel">
+<path d="M0 -9L7 0L0 9L-7 0Z" fill="url(#burnish)" stroke="#2e1607" stroke-width="1.5"/>
+<path d="M0 -5L3 0L0 5L-3 0Z" fill="#fce1a0" stroke="#754826"/>
+</g>
+</defs><use xlink:href="#bezel"/></svg>

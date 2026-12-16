@@ -1,0 +1,258 @@
+{
+  "files": [
+    {
+      "bytes": 429690,
+      "path": "catalogue.json",
+      "sha256": "14cf9316eea4653ee030444f0865cc69fd1975e0fcf1a32f2faf6a5a64615edb"
+    },
+    {
+      "bytes": 286425,
+      "path": "catalogue.lua",
+      "sha256": "372f81b117d11aff67ee0680e96c7e6e996a7bc9d732dbf736a5e78425242187"
+    },
+    {
+      "bytes": 1837,
+      "path": "changes.json",
+      "sha256": "7aa96233b639c0a9ac7ae43bee031e6a2be174b206d7e24ed7009831cbed89f1"
+    },
+    {
+      "bytes": 221525,
+      "path": "coverage.json",
+      "sha256": "322fb0d8f69ab900f5dad2d3d63bcefc957158f226757d8f7efb6b8989d4eb41"
+    },
+    {
+      "bytes": 2796349,
+      "path": "details.json",
+      "sha256": "101c151950ae8e155e27b7acb6ae9303e81b1dceac86f5b6d12aed740f7763b0"
+    },
+    {
+      "bytes": 923239,
+      "path": "details.lua",
+      "sha256": "79269397f4492d52dfdaae958b7b86087ebd2cd4b3b78ca55b373dfc3d82dbed"
+    },
+    {
+      "bytes": 637125,
+      "path": "enrichment.json",
+      "sha256": "c90ccb05d94fd57b8838c1eab0c5bdcf6fd106aa1cf961e4fda18c319f3d0b47"
+    },
+    {
+      "bytes": 173505,
+      "path": "enrichment.lua",
+      "sha256": "5385a89e5f8f128ae0c0978832ce5467f429032fc7e9160a2adc71412ba41f5b"
+    },
+    {
+      "bytes": 9274,
+      "path": "input-manifest.json",
+      "sha256": "e211db1559fc25e70ee831fb7d60c8ae806a979b32c70f1367f4431653f04fc8"
+    },
+    {
+      "bytes": 8087899,
+      "path": "normalized.json",
+      "sha256": "4056eaf0be1a551d84f7d62c2c17d678a35050e48c0d85107a7169c2d5ee8e17"
+    },
+    {
+      "bytes": 1100,
+      "path": "notices/ForeverDB/LICENSE-AllTheThings.txt",
+      "sha256": "735de073c71772e0875d38bf5c86cf5a52bce2a02aec289b1061ac14bc507110"
+    },
+    {
+      "bytes": 4151,
+      "path": "notices/ForeverDB/LICENSE-DATA.txt",
+      "sha256": "b0d05dd62abc869df9f592ec16724887c9c242d43b2af3ef0516ae7aaa185aaa"
+    },
+    {
+      "bytes": 25024,
+      "path": "notices/ForeverDB/LICENSE-DropTables.txt",
+      "sha256": "138af2e1d3387a92ae9246b47c04715025497e335767e42102bc4906d3f02d3d"
+    },
+    {
+      "bytes": 35821,
+      "path": "notices/ForeverDB/LICENSE-GPL.txt",
+      "sha256": "81cbae84a29ce7e770bf2bc7b178e50bda0ce8de6067aba661b0bc7b05b562f8"
+    },
+    {
+      "bytes": 1136,
+      "path": "notices/ForeverDB/LICENSE-InFlight.txt",
+      "sha256": "c232836e617adc823b432721c1e4ab090d3f22b3f17fdc1e50ba8e997b108ae2"
+    },
+    {
+      "bytes": 1102,
+      "path": "notices/ForeverDB/LICENSE-pfQuest.txt",
+      "sha256": "9d5954a4b173f95afa602a590105cd16797ac954b50285b34fcbb6aa26fe07f1"
+    },
+    {
+      "bytes": 1100,
+      "path": "notices/ForeverDB_Full/LICENSE-AllTheThings.txt",
+      "sha256": "735de073c71772e0875d38bf5c86cf5a52bce2a02aec289b1061ac14bc507110"
+    },
+    {
+      "bytes": 4151,
+      "path": "notices/ForeverDB_Full/LICENSE-DATA.txt",
+      "sha256": "b0d05dd62abc869df9f592ec16724887c9c242d43b2af3ef0516ae7aaa185aaa"
+    },
+    {
+      "bytes": 25024,
+      "path": "notices/ForeverDB_Full/LICENSE-DropTables.txt",
+      "sha256": "138af2e1d3387a92ae9246b47c04715025497e335767e42102bc4906d3f02d3d"
+    },
+    {
+      "bytes": 35821,
+      "path": "notices/ForeverDB_Full/LICENSE-GPL.txt",
+      "sha256": "81cbae84a29ce7e770bf2bc7b178e50bda0ce8de6067aba661b0bc7b05b562f8"
+    },
+    {
+      "bytes": 1136,
+      "path": "notices/ForeverDB_Full/LICENSE-InFlight.txt",
+      "sha256": "c232836e617adc823b432721c1e4ab090d3f22b3f17fdc1e50ba8e997b108ae2"
+    },
+    {
+      "bytes": 1102,
+      "path": "notices/ForeverDB_Full/LICENSE-pfQuest.txt",
+      "sha256": "9d5954a4b173f95afa602a590105cd16797ac954b50285b34fcbb6aa26fe07f1"
+    },
+    {
+      "bytes": 1076,
+      "path": "notices/recipe-reference-MIT.txt",
+      "sha256": "2f017cd7a638b5972893ffc9b88d600e11789c24c16bb08d9d75638ab7c5c551"
+    },
+    {
+      "bytes": 399,
+      "path": "REVIEW.md",
+      "sha256": "70c1581c60d10c98920b6ee357a7041f44fb103e4c9b00ae3784736434900b2d"
+    },
+    {
+      "bytes": 9562839,
+      "path": "summary.json",
+      "sha256": "946883ac29b9f610f504e36d83435a7fb4e1f51d44a153d7ad85cf3846c3c1c1"
+    },
+    {
+      "bytes": 5367462,
+      "path": "summary.lua",
+      "sha256": "f252892f593a014381dca9f9c4c23fef2072b019cb99edb6602d85d20b1d1602"
+    }
+  ],
+  "inputManifest": "e211db1559fc25e70ee831fb7d60c8ae806a979b32c70f1367f4431653f04fc8",
+  "schema": 1,
+  "toolFiles": [
+    {
+      "bytes": 7876,
+      "path": "audit-single-use.cjs",
+      "sha256": "2d861f6ee3df1b05ae61ebb5350aa354068b566c67f7d3f71d8c56c02ac624c2"
+    },
+    {
+      "bytes": 8695,
+      "path": "build.cjs",
+      "sha256": "7f8014ebc9846aad62252ee8911177644dba96d2cda06d3f2066b860fc87d9d2"
+    },
+    {
+      "bytes": 5504,
+      "path": "capture.cjs",
+      "sha256": "52135a9325106aeade93f0a6538a64585e2e05ec50ea450020d5c70e859d2140"
+    },
+    {
+      "bytes": 4011,
+      "path": "check-lua.cjs",
+      "sha256": "a071b681200f22b05b14516bba1199a82607ab37403f3aea8c20eab5e8dc8661"
+    },
+    {
+      "bytes": 1242,
+      "path": "inspect.cjs",
+      "sha256": "d9b60c947bbbf9351cacca506ec5104e6610dc26a5a4ec17bfae520c05c02005"
+    },
+    {
+      "bytes": 3271,
+      "path": "package-preview.cjs",
+      "sha256": "4c4bc13d315417a1d07831c458455565d65b2aaa29105bf979d44b18d94b57e4"
+    },
+    {
+      "bytes": 1498,
+      "path": "query.cjs",
+      "sha256": "19f7e67dd5c8983748558a403eeb3ef6aeb12e248888543cf01b11f910c2901a"
+    },
+    {
+      "bytes": 4126,
+      "path": "review.cjs",
+      "sha256": "68da1cbe4c719b906e6e0f855e22e3e801ae3880d82bbbdd4c7f0cfd442bbb59"
+    },
+    {
+      "bytes": 3358,
+      "path": "test-build.cjs",
+      "sha256": "3487c4f896f048afd153e70fdcdc1e49edbdfc790d18eed48322ff40d4f31b38"
+    },
+    {
+      "bytes": 7730,
+      "path": "test-enrichment.cjs",
+      "sha256": "c8a1a0a12dd984cac3ddeeb1401ea9f063498ac954d902e26d932baf4c19737e"
+    },
+    {
+      "bytes": 9457,
+      "path": "test-projection.cjs",
+      "sha256": "d68672bf5cb81db67256d443ae75f367366edd79f6c3219bf2b70a4ea2f9a009"
+    },
+    {
+      "bytes": 8576,
+      "path": "test.cjs",
+      "sha256": "31df331551b71028ad0b99d6b942131ce2be8b5f42ae0ac60d3560def36de8d9"
+    },
+    {
+      "bytes": 2947,
+      "path": "lib/common.cjs",
+      "sha256": "c3dd0e3b9a8cddf2038443e1684c87e5f275ed8f6797ec0a34f472318e0f9377"
+    },
+    {
+      "bytes": 2028,
+      "path": "lib/enriched-responses.cjs",
+      "sha256": "c224965baffaf1fbc8404cc2620105ca38535cf5ae3428be0b9faf1c3203a606"
+    },
+    {
+      "bytes": 5581,
+      "path": "lib/enrichment.cjs",
+      "sha256": "99b25440b3967ced797fbab9ca409de0faa7e25b8e1b1853047a81a11056f755"
+    },
+    {
+      "bytes": 3625,
+      "path": "lib/export.cjs",
+      "sha256": "c556eb1390e3d72a257472a61cb327dff0beb4f11ffd84aac69e32cadf51abc8"
+    },
+    {
+      "bytes": 5917,
+      "path": "lib/forever.cjs",
+      "sha256": "888ba6cfcceda2a44a61ecd73272333daae459eca601a3dd15b8db2d64ae08a9"
+    },
+    {
+      "bytes": 2779,
+      "path": "lib/lua-reader.cjs",
+      "sha256": "47eb10be68349423d6b6e8ac6f5ead6509a1b9a8c2c62423ec2f48b9d9302ec9"
+    },
+    {
+      "bytes": 1903,
+      "path": "lib/materials.cjs",
+      "sha256": "e9ea1a9dff7e7a6941f4d77db66ba689aac5f904efb9bb7343a051c1adc14426"
+    },
+    {
+      "bytes": 14560,
+      "path": "lib/projection.cjs",
+      "sha256": "22c1f4d6d044ffb897922565d8e28377407dc1ba5c1d3ac414a4f77dcfa3a59a"
+    },
+    {
+      "bytes": 6314,
+      "path": "lib/recipes.cjs",
+      "sha256": "df74110aacdf95b6c8dc333ca53629900b1285655b07ba69dcd4eeae26835b20"
+    },
+    {
+      "bytes": 4410,
+      "path": "lib/responses.cjs",
+      "sha256": "305989c8a46fdd26730d31fd9a9e62bd5d944a268baab2909dcd60d131f0b441"
+    },
+    {
+      "bytes": 21550,
+      "path": "lib/source-kinds.json",
+      "sha256": "3a95a924672b40fbe7b56a7fc8710e9f7f30b253ad7e990f2f660ad3e6194d6b"
+    },
+    {
+      "bytes": 4350,
+      "path": "lib/tables.cjs",
+      "sha256": "58ac1c9d67f52b4d0de73c7667dd32b0a2f3baf95306a3c9a065474428d24ac3"
+    }
+  ]
+}

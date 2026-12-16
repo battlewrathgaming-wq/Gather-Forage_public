@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Gather &amp; Forage — Active Pathseeker target</title>
+<defs>
+<linearGradient id="gfbr" x1=".18" y1="0" x2=".82" y2="1">
+<stop stop-color="#fff0ac"/><stop offset=".21" stop-color="#f7b45d"/><stop offset=".45" stop-color="#cd732b"/><stop offset=".64" stop-color="#97431a"/><stop offset=".89" stop-color="#ee9444"/><stop offset="1" stop-color="#ae501b"/>
+</linearGradient>
+<linearGradient id="gfsteel" x1=".23" y1=".15" x2=".8" y2=".75">
+<stop stop-color="#8793aa"/><stop offset=".39" stop-color="#f4ffff"/><stop offset=".64" stop-color="#d4e3f3"/><stop offset="1" stop-color="#72839b"/>
+</linearGradient>
+<radialGradient id="gfinset" cx=".6" cy=".86" r=".84"><stop stop-color="#873817"/><stop offset=".72" stop-color="#4c200d"/><stop offset="1" stop-color="#230f08"/></radialGradient>
+</defs>
+<g id="gfdisc">
+<circle cx="43" cy="57" r="40" fill="#7b310f" stroke="#180c07" stroke-width="5"/>
+<circle cx="42" cy="55" r="37.5" fill="url(#gfbr)"/>
+<circle cx="42" cy="55" r="26.5" fill="url(#gfinset)" stroke="#64250d" stroke-width="2"/>
+<circle cx="42" cy="55" r="15" fill="url(#gfbr)" stroke="#e59644" stroke-width="1.7"/>
+<path d="M7 55A35 35 0 0 1 42 20" stroke="#fff3b8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M21 73Q38 92 61 75" stroke="#ffdb89" stroke-width="2" fill="none" opacity=".8"/>
+</g>
+<g id="gfsilver" stroke-linejoin="round">
+<path d="M39 59L47 38L51 42L67 26L68 15L82 2L83 14L96 15L82 30L72 31L57 47L61 51Z" fill="url(#gfsteel)" stroke="#140e0c" stroke-width="5"/>
+<path d="M39 59L47 38L51 42L67 26L68 15L82 2L82 17Z" fill="#fffcf3"/>
+<path d="M39 59L82 17L96 15L82 30L72 31L57 47L61 51Z" fill="#abc1d6"/>
+<path d="M51 47L82 16" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M71 24L83 23" stroke="#71879b" stroke-width="2"/>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+Gather & Forage 1.0.0-rc.1 | 16 December 2026
+Original addon and modifications by Battle_wrath.
+
+Database
+ForeverDB by Fatedfr and contributors, https://github.com/foreverfraddons/forever-db
+The merged data is distributed under GPLv3. See notices/LICENSE-GPL.txt.
+Both the base and Full modules are represented by each release's notice.
+2026.12.08.120  b621112fc4b55501  notices/LICENSE-DATA-120.txt
+https://github.com/foreverfraddons/forever-db/tree/639112e5d19a59595e10429de37a8136ca3e61a5
+2026.12.14.245  4be05bbccdc3a78f  notices/LICENSE-DATA-245.txt
+https://github.com/foreverfraddons/forever-db/tree/548f228dcb92e0677d3373a81f13b1a2dae729d9
+
+Changes made 8-16 December 2026
+We selected crafting materials and linked recorded sources, rates and locations. We filtered coordinates against map boundaries, grouped equivalent resource names, calculated counts and rankings, and encoded continent and overview indexes. We refreshed herb and ore locations from .245 and filtered additional observations using 40-yard spacing. We precomputed groups and their display order. The .245 supplement uses gathering and map fields. Its notice includes Kovarel's reputation data credit.
+
+Attribution
+Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables
+Drop Tables data remains under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.
+Data from Everloot (https://everloot.app), CC BY-SA 4.0.
+See notices/LICENSE-DropTables.txt for modifications, original credits and the historical Blackthornes Farmer MIT notice. No Drop Tables addon code is bundled.
+
+Gather & Forage uses data from ForeverDB. ForeverDB reports that some QuestieDB corrections were generated from Wowhead's Forever pages. We haven't established whether those corrections appear in our indexes. To report a concern, please include the addon version and any affected item, creature or zone. QuestieDB describes a historical contributor licensing limitation in its licence file at https://github.com/Questie/QuestieDB/blob/83878a60fcfa7170884304f001743f608fdc34f9/LICENSE.md
+
+The upstream notices also credit AllTheThings, VMaNGOS, cMaNGOS, pfQuest, LegacyForever, Shortest Path Forever, InFlight, player recordings, client data and other contributors. See notices/upstream-revisions.txt for reviewed Git revisions. Recipe comparison used DwarfExplorersBible (Kenny, masterred92), see notices/recipe-reference-MIT.txt. Client data includes enUS build 1.60.1.71139 tables from wago.tools. World of Warcraft and its game assets belong to Blizzard Entertainment. This addon is independent.

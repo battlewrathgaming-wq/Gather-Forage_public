@@ -1,0 +1,8 @@
+Gather & Forage
+Copyright (c) 2026 Battle_wrath
+
+The combined addon and our original in-game artwork are distributed under the GNU General Public License, version 3 only. The full licence is in notices/LICENSE-GPL.txt. This program comes without warranty to the extent permitted by law.
+
+As an additional option, Battle_wrath offers the original Gather & Forage source code under the MIT License in MIT.txt. This applies to our original Lua, XML and build code, including our code within generated files. It does not cover data records or indexes, artwork, third-party code or the CurseForge listing logo. Retain all applicable notices.
+
+See CREDITS.txt and notices for the data sources, modifications and third-party terms. The source release for this version is Gather-and-Forage-1.0.0-rc.1-source.zip.

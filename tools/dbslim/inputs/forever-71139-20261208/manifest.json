@@ -1,0 +1,262 @@
+{
+  "build": "1.60.1.71139",
+  "capturedAt": "2026-12-08T09:30:22.403Z",
+  "clientSources": {
+    "ItemSparse": "https://wago.tools/db2/ItemSparse/csv?product=wowf&build=1.60.1.71139",
+    "SkillLine": "https://wago.tools/db2/SkillLine/csv?product=wowf&build=1.60.1.71139",
+    "SkillLineAbility": "https://wago.tools/db2/SkillLineAbility/csv?product=wowf&build=1.60.1.71139",
+    "SpellEffect": "https://wago.tools/db2/SpellEffect/csv?product=wowf&build=1.60.1.71139",
+    "SpellName": "https://wago.tools/db2/SpellName/csv?product=wowf&build=1.60.1.71139",
+    "SpellReagents": "https://wago.tools/db2/SpellReagents/csv?product=wowf&build=1.60.1.71139",
+    "TradeSkillCategory": "https://wago.tools/db2/TradeSkillCategory/csv?product=wowf&build=1.60.1.71139"
+  },
+  "files": [
+    {
+      "bytes": 5367685,
+      "path": "client/ItemSparse.csv",
+      "sha256": "35fae3d9f818398ac1fd82f7a8ed16000a21c3c955464d3eacdb23ac19c6c4b6"
+    },
+    {
+      "bytes": 14266,
+      "path": "client/SkillLine.csv",
+      "sha256": "f3867d43ab42d1f5278e6e5028d0151bc06e4ef8e5cbd790a20df6ee57aa654d"
+    },
+    {
+      "bytes": 407585,
+      "path": "client/SkillLineAbility.csv",
+      "sha256": "ecdc96fca011a72281802b0a10e6e36dbcc9c072c2dfae93b5ceaa9f31aa74e7"
+    },
+    {
+      "bytes": 3931278,
+      "path": "client/SpellEffect.csv",
+      "sha256": "66902e25be056f307df15c938998fd1fa5ff0fb972501b428a1dcd8d2ffde024"
+    },
+    {
+      "bytes": 852058,
+      "path": "client/SpellName.csv",
+      "sha256": "68749e0ba9ff9137428c9ceeeea3ca24b7502eaae4830426199d38792e6f01c0"
+    },
+    {
+      "bytes": 291445,
+      "path": "client/SpellReagents.csv",
+      "sha256": "12f41a3abe439c23fece723807278d5a0794c7cfbbf5a42cd480c616b1997e7f"
+    },
+    {
+      "bytes": 7960,
+      "path": "client/TradeSkillCategory.csv",
+      "sha256": "96d291070c6e099a16e5251fcf511cdfe0fef700a7dc1d691d8839c8633699c8"
+    },
+    {
+      "bytes": 3398509,
+      "path": "forever/ForeverDB/ForeverDB_2.lua",
+      "sha256": "bd47d998d49a9b263aa2c055c3b722cd97abf0a7c9cd168f03c75958c793c466"
+    },
+    {
+      "bytes": 3554923,
+      "path": "forever/ForeverDB/ForeverDB_3.lua",
+      "sha256": "32e570bdfd02b9d8a31c33e28f88a92da1e1401b5023ecb4adaac5f6047e533d"
+    },
+    {
+      "bytes": 3522433,
+      "path": "forever/ForeverDB/ForeverDB_4.lua",
+      "sha256": "77567665335ed69a4e9e40bcadbfc72156ea2685289560fb88704016c6c9ba87"
+    },
+    {
+      "bytes": 470494,
+      "path": "forever/ForeverDB/ForeverDB_5.lua",
+      "sha256": "f342cda46afbd123f932ede385b249dbe4bae0c53cf89b799c386e005182a98e"
+    },
+    {
+      "bytes": 3482079,
+      "path": "forever/ForeverDB/ForeverDB.lua",
+      "sha256": "330ba9efeed76f3a6e075058a07adf31928456a414c27d533aa591e9cba030e9"
+    },
+    {
+      "bytes": 672,
+      "path": "forever/ForeverDB/ForeverDB.toc",
+      "sha256": "911326137cf978f5520c7fd2348f850319ce6856aecc0054f691ed4387652bec"
+    },
+    {
+      "bytes": 1100,
+      "path": "forever/ForeverDB/LICENSE-AllTheThings.txt",
+      "sha256": "735de073c71772e0875d38bf5c86cf5a52bce2a02aec289b1061ac14bc507110"
+    },
+    {
+      "bytes": 4151,
+      "path": "forever/ForeverDB/LICENSE-DATA.txt",
+      "sha256": "b0d05dd62abc869df9f592ec16724887c9c242d43b2af3ef0516ae7aaa185aaa"
+    },
+    {
+      "bytes": 25024,
+      "path": "forever/ForeverDB/LICENSE-DropTables.txt",
+      "sha256": "138af2e1d3387a92ae9246b47c04715025497e335767e42102bc4906d3f02d3d"
+    },
+    {
+      "bytes": 35821,
+      "path": "forever/ForeverDB/LICENSE-GPL.txt",
+      "sha256": "81cbae84a29ce7e770bf2bc7b178e50bda0ce8de6067aba661b0bc7b05b562f8"
+    },
+    {
+      "bytes": 1136,
+      "path": "forever/ForeverDB/LICENSE-InFlight.txt",
+      "sha256": "c232836e617adc823b432721c1e4ab090d3f22b3f17fdc1e50ba8e997b108ae2"
+    },
+    {
+      "bytes": 1102,
+      "path": "forever/ForeverDB/LICENSE-pfQuest.txt",
+      "sha256": "9d5954a4b173f95afa602a590105cd16797ac954b50285b34fcbb6aa26fe07f1"
+    },
+    {
+      "bytes": 3180761,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_2.lua",
+      "sha256": "69f6ef9b97870f30442be52ac67b5ad2bfa69f79a0aa478ed9d8e3e5ed70d39f"
+    },
+    {
+      "bytes": 3190791,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_3.lua",
+      "sha256": "ed33b70e75205bf3019142d93c2779cd5d6c2cbeab99280f47d1ef08e7c4cb04"
+    },
+    {
+      "bytes": 3397292,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_4.lua",
+      "sha256": "f2238a9a5696e77dad728806b0ff7e76ec1e5b349299a55a500f4f4a0f78a46e"
+    },
+    {
+      "bytes": 3513314,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_5.lua",
+      "sha256": "56ddb96895276f50b6659b369a6aa0bde048980323e82b28e0c88292ce5b7aed"
+    },
+    {
+      "bytes": 3255479,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_6.lua",
+      "sha256": "105be88294b99f4711e3f0ed5889aa604dbfc97a192a150da1286435849f50d9"
+    },
+    {
+      "bytes": 3192115,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_7.lua",
+      "sha256": "cebe928d03f6fd1a34eb6f731a24c412280219aefb4845fcdaea5212f31d4a22"
+    },
+    {
+      "bytes": 3178478,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_8.lua",
+      "sha256": "5adf64d499644b4bef0f2ec6235103195e367f1e465a01c74b7f2619a7e9bc7a"
+    },
+    {
+      "bytes": 3038005,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full_9.lua",
+      "sha256": "17a7c01202c6217f9867edf251d02e90fe9c4b699ab788c247aae82c6148100a"
+    },
+    {
+      "bytes": 3193211,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full.lua",
+      "sha256": "94d237416e020e0c1c5e61d3295bf7350521f07519c6feb3e98cf3fe9b70f7d5"
+    },
+    {
+      "bytes": 697,
+      "path": "forever/ForeverDB_Full/ForeverDB_Full.toc",
+      "sha256": "21d2060d0ad11231c4eb5f5ea3e55803f87cf6f6767898e87dc98f425b9dd35a"
+    },
+    {
+      "bytes": 1100,
+      "path": "forever/ForeverDB_Full/LICENSE-AllTheThings.txt",
+      "sha256": "735de073c71772e0875d38bf5c86cf5a52bce2a02aec289b1061ac14bc507110"
+    },
+    {
+      "bytes": 4151,
+      "path": "forever/ForeverDB_Full/LICENSE-DATA.txt",
+      "sha256": "b0d05dd62abc869df9f592ec16724887c9c242d43b2af3ef0516ae7aaa185aaa"
+    },
+    {
+      "bytes": 25024,
+      "path": "forever/ForeverDB_Full/LICENSE-DropTables.txt",
+      "sha256": "138af2e1d3387a92ae9246b47c04715025497e335767e42102bc4906d3f02d3d"
+    },
+    {
+      "bytes": 35821,
+      "path": "forever/ForeverDB_Full/LICENSE-GPL.txt",
+      "sha256": "81cbae84a29ce7e770bf2bc7b178e50bda0ce8de6067aba661b0bc7b05b562f8"
+    },
+    {
+      "bytes": 1136,
+      "path": "forever/ForeverDB_Full/LICENSE-InFlight.txt",
+      "sha256": "c232836e617adc823b432721c1e4ab090d3f22b3f17fdc1e50ba8e997b108ae2"
+    },
+    {
+      "bytes": 1102,
+      "path": "forever/ForeverDB_Full/LICENSE-pfQuest.txt",
+      "sha256": "9d5954a4b173f95afa602a590105cd16797ac954b50285b34fcbb6aa26fe07f1"
+    },
+    {
+      "bytes": 3,
+      "path": "hotfix/ItemSparse.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 45097,
+      "path": "hotfix/SkillLine.json",
+      "sha256": "5b421e1ec275e2f9d5100a739e09a0a15e8f73b856a05589085c0bcd6b68f37f"
+    },
+    {
+      "bytes": 613346,
+      "path": "hotfix/SkillLineAbility.json",
+      "sha256": "b92202d9a0667a7211c07bb33db4136966120c7dc96cae6eecf83d6ae8d5a715"
+    },
+    {
+      "bytes": 15306853,
+      "path": "hotfix/SpellEffect.json",
+      "sha256": "f0fe34b0a9e5236a3cb57e33cb1a6695819e76bcf030329c76625991462f5a5d"
+    },
+    {
+      "bytes": 3,
+      "path": "hotfix/SpellName.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 103617,
+      "path": "hotfix/SpellReagents.json",
+      "sha256": "ae45a628d91d180eebb50b4119ceb2665645f8ae46ea070c7d41b801387b9b82"
+    },
+    {
+      "bytes": 17079,
+      "path": "hotfix/TradeSkillCategory.json",
+      "sha256": "b6cd1df38482302cd9baa175a1667cc73f606d74d6cf87ddfd1ecf381c149efc"
+    },
+    {
+      "bytes": 42,
+      "path": "reference/commit.txt",
+      "sha256": "14d5e2a9833fa7d6479105cc663dac90c7034c8501c4d23976cc24cf2e0f012f"
+    },
+    {
+      "bytes": 250420,
+      "path": "reference/Data.lua",
+      "sha256": "b81f2692115acf12dccb24ec5ebc36f37155456cafda61b8445347a3d4b58e4d"
+    },
+    {
+      "bytes": 1076,
+      "path": "reference/LICENSE",
+      "sha256": "2f017cd7a638b5972893ffc9b88d600e11789c24c16bb08d9d75638ab7c5c551"
+    }
+  ],
+  "foreverSource": "https://github.com/foreverfraddons/forever-db",
+  "hotfixPolicy": {
+    "ItemSparse": "baseline_identity_only",
+    "SkillLine": "all_captured_pages",
+    "SkillLineAbility": "all_captured_pages",
+    "SpellEffect": "all_captured_pages",
+    "SpellName": "baseline_identity_only",
+    "SpellReagents": "all_captured_pages",
+    "TradeSkillCategory": "all_captured_pages"
+  },
+  "hotfixSource": "https://wago.tools/hotfixes",
+  "kind": "dbslim-input",
+  "locale": "enUS",
+  "product": "wowf",
+  "recipeReference": "https://github.com/masterred92/DwarfExplorersBible",
+  "reuse": {
+    "SkillLineAbility": "locally_reingested_interrupted_capture",
+    "SpellEffect": "locally_reingested_interrupted_capture",
+    "SpellName": "locally_reingested_interrupted_capture",
+    "SpellReagents": "locally_reingested_interrupted_capture"
+  },
+  "schema": 1
+}

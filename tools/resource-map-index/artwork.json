@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "itemIDs": {"Dark Iron Deposit": 11370},
+  "herbs": "Unique exact item-name match in pinned ForeverDB item table; item field 8 is the icon FileDataID",
+  "mining": {
+    "Copper Vein": "Copper Ore",
+    "Tin Vein": "Tin Ore",
+    "Silver Vein": "Silver Ore",
+    "Gold Vein": "Gold Ore",
+    "Iron Deposit": "Iron Ore",
+    "Mithril Deposit": "Mithril Ore",
+    "Truesilver Deposit": "Truesilver Ore",
+    "Small Thorium Vein": "Thorium Ore",
+    "Rich Thorium Vein": "Thorium Ore",
+    "Heavy Thorium Vein": "Thorium Ore",
+    "Dark Iron Deposit": "Dark Iron Ore",
+    "Incendicite Mineral Vein": "Incendicite Ore",
+    "Ooze Covered Gold Vein": "Gold Ore",
+    "Ooze Covered Mithril Deposit": "Mithril Ore",
+    "Ooze Covered Silver Vein": "Silver Ore",
+    "Ooze Covered Thorium Vein": "Thorium Ore",
+    "Ooze Covered Rich Thorium Vein": "Thorium Ore",
+    "Ooze Covered Truesilver Deposit": "Truesilver Ore"
+  },
+  "notes": "Mining associations select family artwork, not yield claims. Heavy Thorium has no positive odrop evidence in this snapshot. Herb identity also does not imply a populated loot-rate table. Unmapped names fail the package build."
+}

@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Gather & Forage - Map Inspection Lab
+## Notes: Isolated focused map presentation. /gninspect. Recorded fixtures; portrait placeholder.
+## Version: 0.1.7-dev
+## OptionalDeps: GatherNext_ResourceMapLab
+Locale-enUS.lua
+Fixture.lua
+Grouping.lua
+Inspection.lua
+View.lua
+Presentation.lua
+Pins.xml
+Core.lua
